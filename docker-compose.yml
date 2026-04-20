@@ -1,0 +1,14 @@
+version: '3.8'
+services:
+  site-one:
+    image: nginx:alpine
+    ports:
+      - "8081:80"
+    volumes:
+      - ./index.html:/usr/share/nginx/html/index.html
+
+  site-two:
+    image: nginx:alpine
+    ports:
+      - "8082:80"
+    # Тут будет стандартная страница Nginx

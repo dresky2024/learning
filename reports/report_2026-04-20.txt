@@ -1,0 +1,12 @@
+--- ОТЧЕТ О СИСТЕМЕ ОТ Mon Apr 20 10:35:12 UTC 2026 ---
+
+1. Свободная память:
+               total        used        free      shared  buff/cache   available
+Mem:           7.7Gi       612Mi       6.9Gi       3.9Mi       356Mi       7.1Gi
+Swap:          2.0Gi          0B       2.0Gi
+
+2. ТОП-5 процессов по потреблению памяти:
+USER         PID %CPU %MEM    VSZ   RSS TTY      STAT START   TIME COMMAND
+root          11  0.0  0.0   7888  3968 ?        R    10:35   0:00 ps aux --sort=-%mem
+root           1 20.0  0.0   4324  3200 ?        Ss   10:35   0:00 /bin/bash ./check_system.sh
+root          12  0.0  0.0   2708  1280 ?        S    10:35   0:00 head -n 6
